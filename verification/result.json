@@ -1,0 +1,28 @@
+{
+  "result": "proved",
+  "first_verified_at": "2026-12-24T17:42:15+00:00",
+  "local_reverification_at": "2026-12-26T13:21:46+00:00",
+  "source_sha256": "d0fe2239b57cd3e49e536ce67d09634ca1e088a17be4236845686b2dfeb84d21",
+  "declarations": [
+    {
+      "file": "Research/Claim/Main.lean",
+      "name": "CFM.Seven.caseA",
+      "statement": "CFM.Seven.caseA : ∃ q,\n  CFM.Seven.InBox q ∧\n    CFM.Seven.TightBox q ∧\n      CFM.Seven.equations q = 0 ∧\n        (∀ (r : CFM.Seven.Vec), CFM.Seven.InBox r ∧ CFM.Seven.equations r = 0 → r = q) ∧\n          CFM.Seven.Feasible (q 0) (q 1) (q 2) (q 3) (q 4) (q 5) (q 6) (q 7) (q 8) (q 9) (q 10) (q 11) (q 19) ∧\n            CFM.Seven.optimalPeak = q 19 / √14 ∧\n              CFM.Seven.optimalCrestFactor = 2 * (q 19 / √14) ∧\n                (∃ a b c d e f g, CFM.Seven.peak a b c d e f g = q 19 / √14) ∧\n                  ∀ (a b c d e f g : ℝ),\n                    (∃ t ∈ Set.Icc 0 1, |CFM.Seven.unitWave a b c d e f g t| = CFM.Seven.peak a b c d e f g) ∧\n                      q 19 / √14 ≤ CFM.Seven.peak a b c d e f g ∧\n                        (CFM.Seven.peak a b c d e f g = q 19 / √14 ↔\n                            CFM.Seven.Orbit q (Real.cos (b - 2 * a)) (Real.sin (b - 2 * a)) (Real.cos (c - 3 * a))\n                              (Real.sin (c - 3 * a)) (Real.cos (d - 4 * a)) (Real.sin (d - 4 * a))\n                              (Real.cos (e - 5 * a)) (Real.sin (e - 5 * a)) (Real.cos (f - 6 * a))\n                              (Real.sin (f - 6 * a)) (Real.cos (g - 7 * a)) (Real.sin (g - 7 * a))) ∧\n                          CFM.Seven.rms a b c d e f g = 1 / 2 ∧\n                            CFM.Seven.crestFactor a b c d e f g = 2 * CFM.Seven.peak a b c d e f g",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "file": "Research/Claim/Main.lean",
+      "name": "CFM.Seven.optimal_decimals",
+      "statement": "CFM.Seven.optimal_decimals : (0.7054107189 < CFM.Seven.optimalPeak ∧ CFM.Seven.optimalPeak < 0.7054107191) ∧\n  1.4108214378 < CFM.Seven.optimalCrestFactor ∧ CFM.Seven.optimalCrestFactor < 1.4108214380",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ]
+}
